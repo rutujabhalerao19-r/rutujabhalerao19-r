@@ -1,67 +1,74 @@
-# Hi there 👋, I'm Rutuja Shivaji Bhalerao
+<div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Digital+Forensics+Enthusiast;Cybersecurity+Student;Linux+%7C+Python+%7C+OSINT;Future+DFIR+Professional" />
+# 👾 Rutuja Shivaji Bhalerao
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00FF41&center=true&vCenter=true&width=800&lines=Digital+Forensics+Enthusiast;Cybersecurity+Student;Linux+%7C+Python+%7C+OSINT;Future+DFIR+Professional;Always+Learning+Always+Exploring" />
+
+<img src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif" width="500"/>
 
 ---
 
-## 👩‍💻 About Me
+### 🟢 SYSTEM STATUS
 
-🎓 Cybersecurity Student at **Sanjivani University**
-🔍 Passionate about **Digital Forensics & Incident Response (DFIR)**
-🐧 Learning Linux, Networking and Cybersecurity
-🐍 Programming in Python & Java
+```text
+NAME      : RUTUJA SHIVAJI BHALERAO
+
+ROLE      : CYBERSECURITY STUDENT
+
+SPECIALTY : DIGITAL FORENSICS
+
+LOCATION  : YEOLA, NASHIK, INDIA
+
+STATUS    : LEARNING | BUILDING | GROWING
+```
+
+---
+
+## 👩‍💻 ABOUT ME
+
+🎓 Student at **Sanjivani University**
+
+🔍 Passionate about **Digital Forensics & Incident Response**
+
+🐍 Learning Python for Security
+
+🐧 Exploring Linux & Networking
+
+🛡 Interested in DFIR, OSINT and Cybersecurity
+
 🎯 Goal: Become a Digital Forensics Expert
-📍 Yeola, Nashik, Maharashtra, India
 
 ---
 
-## 🌱 Currently Learning
+## ⚔ TECH STACK
 
-* Linux Fundamentals
-* Networking Basics
-* Digital Forensics
-* OSINT
-* Wireshark
-* Ethical Hacking
-* Python for Security
+<img src="https://skillicons.dev/icons?i=python,java,linux,git,github,vscode" />
 
----
+<br><br>
 
-## 🛠️ Skills
+<img src="https://img.shields.io/badge/Nmap-00FF41?style=for-the-badge&logoColor=black">
 
-### Programming
+<img src="https://img.shields.io/badge/Wireshark-00FF41?style=for-the-badge">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+<img src="https://img.shields.io/badge/Burp_Suite-00FF41?style=for-the-badge">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
+<img src="https://img.shields.io/badge/Metasploit-00FF41?style=for-the-badge">
 
-### Cybersecurity
+<img src="https://img.shields.io/badge/OSINT-00FF41?style=for-the-badge">
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-
-![Nmap](https://img.shields.io/badge/Nmap-00457C?style=for-the-badge)
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)
-
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge)
-
-![Metasploit](https://img.shields.io/badge/Metasploit-2E5EAA?style=for-the-badge)
-
-![OSINT](https://img.shields.io/badge/OSINT-000000?style=for-the-badge)
-
-![Digital Forensics](https://img.shields.io/badge/Digital_Forensics-00C853?style=for-the-badge)
+<img src="https://img.shields.io/badge/Digital_Forensics-00FF41?style=for-the-badge">
 
 ---
 
-## 🏆 Certifications
+## 🏆 CERTIFICATIONS
 
-✅ Fortinet Certified in Cybersecurity
+🏅 Fortinet Certified in Cybersecurity
 
-✅ Capture The Flag (CTF) Participant
+🏅 Capture The Flag (CTF) Participant
 
 ---
 
-## 📊 Learning Progress
+## 📈 LEARNING PROGRESS
 
 ```text
 Python               ██████░░░░ 60%
@@ -79,61 +86,74 @@ Wireshark            ██░░░░░░░░ 20%
 
 ---
 
-## 🚀 Featured Repositories
+## 🚀 CURRENT MISSION
 
-🔹 Digital-Forensics-Notes
+```text
+[✓] Learning Linux
 
-🔹 Python-Hash-Calculator
+[✓] Python for Cybersecurity
 
-🔹 File-Integrity-Checker
+[✓] Networking Fundamentals
 
-🔹 OSINT-Toolkit
+[ ] Digital Forensics Projects
 
-🔹 Wireshark-Labs
+[ ] Incident Response Labs
 
-🔹 Cybersecurity-Roadmap
-
----
-
-## 📈 GitHub Stats
-
-![Rutuja's GitHub stats](https://github-readme-stats.vercel.app/api?username=rutujabhalerao19-r\&show_icons=true\&theme=tokyonight)
+[ ] Build DFIR Toolkit
+```
 
 ---
 
-## 🔥 GitHub Streak
+## 📊 GITHUB STATS
 
-![GitHub Streak](https://streak-stats.demolab.com?user=rutujabhalerao19-r\&theme=tokyonight)
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rutujabhalerao19-r&show_icons=true&theme=chartreuse-dark"/>
 
----
+<br>
 
-## 📊 Top Languages
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rutujabhalerao19-r\&layout=compact\&theme=tokyonight)
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rutujabhalerao19-r&layout=compact&theme=chartreuse-dark"/>
 
 ---
 
-## 🐍 Contribution Snake
+## 🔥 GITHUB STREAK
 
-![snake gif](https://raw.githubusercontent.com/rutujabhalerao19-r/rutujabhalerao19-r/output/github-contribution-grid-snake.svg)
-
----
-
-## 🌐 Connect With Me
-
-💼 LinkedIn:
-https://www.linkedin.com/in/rutuja-bhalerao-20776832a
-
-🐙 GitHub:
-https://github.com/rutujabhalerao19-r
-
-📧 Email:
-[brutuja061@gmail.com](mailto:brutuja061@gmail.com)
+<img src="https://streak-stats.demolab.com?user=rutujabhalerao19-r&theme=chartreuse-dark" />
 
 ---
 
-### ✨ Quote
+## 🐍 CONTRIBUTION SNAKE
 
-"Every expert was once a beginner. Keep learning, keep building."
+<img src="https://raw.githubusercontent.com/rutujabhalerao19-r/rutujabhalerao19-r/output/github-contribution-grid-snake-dark.svg" />
 
-⭐ Building my future in Cybersecurity & Digital Forensics.
+---
+
+## 🌐 CONNECT WITH ME
+
+<a href="https://github.com/rutujabhalerao19-r">
+<img src="https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=black">
+</a>
+
+<a href="https://www.linkedin.com/in/rutuja-bhalerao-20776832a">
+<img src="https://img.shields.io/badge/LinkedIn-00FF41?style=for-the-badge&logo=linkedin&logoColor=black">
+</a>
+
+<a href="mailto:brutuja061@gmail.com">
+<img src="https://img.shields.io/badge/Email-00FF41?style=for-the-badge&logo=gmail&logoColor=black">
+</a>
+
+---
+
+### 💚 TERMINAL QUOTE
+
+```bash
+> Every expert was once a beginner.
+
+> Stay curious.
+
+> Build daily.
+
+> The journey has just begun...
+```
+
+<img src="https://komarev.com/ghpvc/?username=rutujabhalerao19-r&label=PROFILE+VIEWS&color=00ff41&style=for-the-badge" />
+
+</div>
